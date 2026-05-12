@@ -1,0 +1,14 @@
+[project]
+name = "socialnet_e4a8"
+version = "1.0.0"
+description = "A robust personal social media backend service."
+authors = [
+    { name = "Zachary" },
+]
+dependencies = [
+    "django",
+    "pillow"
+]
+
+[tool.runner]
+entrypoint = "socialnet_engine.py"
